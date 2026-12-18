@@ -1,7 +1,21 @@
-# Project_Data
+# Semantic Segmentation on Deep Learning Applications
 
-This is the project management folder that contains project code, project images, project reports, project gui, and project videos.
+Undergraduate final-year project (CHC6096, 2023) on semantic segmentation using deep learning. The repository contains code, literature, reports, GUI, and media.
 
-Given that GitHub can't upload files larger than 25MB, here are the model weights files which I've stored using Baidu Cloud:
-Link：https://pan.baidu.com/s/1PamVTEwG2L4dL6u0t8daow 
-Code：1111
+## Contents
+
+- `CODES/` — experiments across datasets, backbones, and fine-tuning.
+- `LITERATURE/` — reference papers.
+- `PORJECT_PIC/` — project figures.
+- `PROJECT_GUI/` — GUI code and archive.
+- `REPORT/` — final report, poster, and presentation.
+- `VERSION/` — project iterations.
+- `VIDEO/` — demonstration media.
+
+## Model weights
+
+Model weights are available from [Baidu Netdisk](https://pan.baidu.com/s/1PamVTEwG2L4dL6u0t8daow) (extraction code: `1111`).
+
+## Notes
+
+This repository is an archive of an undergraduate project; the final report is in `REPORT/`.
